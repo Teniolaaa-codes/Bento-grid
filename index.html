@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bento-Grid</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+      :root {
+        --Purple-100: hsl(254, 88%, 90%);
+        --Purple-500: hsl(256, 67%, 59%);
+
+        --Yellow-100: hsl(31, 66%, 93%);
+        --Yellow-500: hsl(39, 100%, 71%);
+
+        --White: hsl(0, 0%, 100%);
+        --Black: hsl(0, 0%, 7%);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-[var(--White)] max-w-[375px] m-auto flex flex-col items-center gap-[25px] px-[15px] py-[30px] border border-red-800 md:w-full md:max-w-[1440px] md:mt-[100px] md:flex md:flex-row md:p-[20px] md:gap-[25px]"
+  >
+    <div
+      class="flex flex-col items-center gap-[25px] md:flex md:flex-col md:items-start md:gap-[25px] md:order-2"
+    >
+      <div
+        class="flex flex-col items-center gap-[25px] md:flex md:flex-row md:items-start md:gap-[25px]"
+      >
+        <div
+          class="flex flex-col items-center gap-[25px] md:flex md:flex-col md:items-start md:gap-[25px]"
+        >
+          <!-- ==========================SECTION-ONE========================== -->
+          <div
+            class="bg-[var(--Purple-500)] p-[40px] rounded-[10px] flex flex-col items-center gap-[5px] text-center md:p-[60px] md:text-center"
+          >
+            <h1
+              class="text-[var(--White)] text-[44px] font-medium font-[DM_Sans] leading-[90%] mb-[30px] md:text-[65px] md:pr-[30px]"
+            >
+              Social Media <span class="text-[var(--Yellow-500)]">10x</span>
+              <i>Faster</i> with AI
+            </h1>
+
+            <img
+              src="/assets/images/illustration-five-stars.webp"
+              alt=""
+              class="px-[32px] md:block md:px-[150px]"
+            />
+
+            <p
+              class="font-[DM_Sans] font-normal text-[18px] text-[var(--Yellow-100)] md:text-[28px]"
+            >
+              Over 4,000 5-star reviews
+            </p>
+          </div>
+
+          <div
+            class="flex flex-col items-center gap-[25px] md:flex md:flex-row md:items-start md:gap-[25px]"
+          >
+            <!-- ==========================SECTION-TWO========================== -->
+            <div
+              class="bg-[var(--White)] p-[10px] rounded-[10px] flex flex-col items-center gap-[12px] text-start shadow-[0_4px_31px_#00000026] md:overflow-hidden md:pl-[15px] md:py-[25px] md:w-[309px]"
+            >
+              <img
+                src="/assets/images/illustration-multiple-platforms.webp"
+                alt=""
+              />
+
+              <h3
+                class="text-[var(--Black)] font-[DM_Sans] font-medium tracking-0 leading-[22px] text-[25px] md:pr-[30px] md:text-[35px] md:leading-[30px]"
+              >
+                Manage multiple accounts and platforms.
+              </h3>
+            </div>
+
+            <!-- ==========================SECTION-THREE========================== -->
+
+            <div
+              class="flex flex-col items-start gap-0 bg-[var(--Yellow-500)] rounded-[12px] pt-[12px] pl-[15px] pr-[55px] h-[215px] relative overflow-hidden md:flex md:flex-col md:items-start md:px-[30px] md:pt-[30px] md:w-[309px] md:h-[242.1px]"
+            >
+              <h4
+                class="text-[var(--Black)] font-[DM_Sans] font-medium tracking-0 leading-[22px] text-[25px] md:pr-[50px] md:mb-[20px]"
+              >
+                Maintain a consistent posting schedule.
+              </h4>
+
+              <img
+                src="/assets/images/illustration-consistent-schedule.webp"
+                alt=""
+                class="w-[220px] absolute top-[70px] md:top-[130px] md:w-[250px]"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- ==========================SECTION-FOUR========================== -->
+        <div
+          class="flex flex-col items-center gap-[20px] bg-[var(--Purple-100)] rounded-[12px] py-[30px] px-[15px] text-center md:h-[650.1px] md:flex md:flex-col md:items-start md:text-start md:px-[35px] md:pt-[60px] md:w-[330px] md:overflow-hidden md:relative md:gap-[360px]"
+        >
+          <h4
+            class="text-[var(--Black)] font-[DM_Sans] font-medium tracking-0 leading-[22px] text-[25px] md:text-[40px] md:pr-0 md:leading-[35px]"
+          >
+            Schedule to social Media.
+          </h4>
+
+          <img src="/assets/images/illustration-schedule-posts.webp" alt="" class="md:absolute md:top-[155px] md:h-[300px]"/>
+
+          <p
+            class="text-[var(--Black)] font-[DM_Sans] font-normal tracking-0 leading-[22px] text-[18px] px-[10px] md:text-[21px] md:p-0"
+          >
+            Optimize post timings to publish content at the perfect time for
+            your audience.
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col items-center gap-[25px] md:flex md:flex-row md:items-start md:gap-[25px]"
+      >
+        <!-- ==========================SECTION-FIVE========================== -->
+        <div
+          class="flex flex-col items-center gap-[35px] bg-[var(--Purple-500)] rounded-[12px] px-[50px] py-[23px] text-center md:order-2 md:flex md:flex-row md:items-center md:p-[20px] md:text-start md:gap-[10px]"
+        >
+          <img
+            src="/assets/images/illustration-grow-followers.webp"
+            alt=""
+            class="md:block md:w-[180px]"
+          />
+
+          <h3
+            class="text-[var(--White)] font-[DM_Sans] font-medium tracking-0 leading-[25px] text-[28px] px-[10px] md:pr-[20px]"
+          >
+            Grow followers with non-stop content.
+          </h3>
+        </div>
+
+        <!-- ==========================SECTION-SIX========================== -->
+        <div
+          class="flex flex-col items-start bg-[var(--White)] rounded-[12px] px-[20px] py-[23px] text-start shadow-[0_4px_31px_#00000026] md:order-1 md:w-[335px]"
+        >
+          <h2
+            class="text-[var(--Black)] font-[DM_Sans] font-medium tracking-0 leading-[25px] text-[32px] mb-[15px]"
+          >
+            >56%
+          </h2>
+
+          <p
+            class="text-[var(--Black)] font-[DM_Sans] font-normal tracking-0 leading-[22px] text-[18px]"
+          >
+            faster audience growth
+          </p>
+
+          <img
+            src="/assets/images/illustration-audience-growth.webp"
+            alt=""
+            class="pr-[90px] pt-[20px]"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="flex flex-col items-center gap-[25px] md:flex md:flex-col md:items-start md:gap-[25px] md:order-1 md:max-h-[879.83]"
+    >
+      <!-- ==========================SECTION-SEVEN========================== -->
+      <div
+        class="flex flex-col items-start bg-[var(--Yellow-100)] gap-[30px] rounded-[12px] px-[20px] py-[35px] text-start md:flex md:items-start md:py-[100px] md:pl-[30px]"
+      >
+        <h4
+          class="text-[var(--Black)] font-[DM_Sans] font-medium tracking-0 leading-[25px] text-[32px] md:w-[160px] md:leading-[28px]"
+        >
+          Create and schedule content
+          <span class="text-[var(--Purple-500)]"><i>quicker.</i></span>
+        </h4>
+
+        <img
+          src="/assets/images/illustration-create-post.webp"
+          alt=""
+          class="w-[200px]"
+        />
+      </div>
+
+      <!-- ==========================SECTION-EIGHT========================== -->
+      <div
+        class="flex flex-col items-start bg-[var(--Yellow-500)] gap-[20px] rounded-[12px] px-[20px] py-[35px] text-start md:flex md:pt-[25px] md:pb-[20px] md:px-[25px] md:items-start"
+      >
+        <h4
+          class="text-[var(--Black)] font-[DM_Sans] font-medium tracking-0 leading-[25px] text-[32px] md:w-[160px] md:mb-[40px]"
+        >
+          Write your content using AI.
+        </h4>
+
+        <img
+          src="/assets/images/illustration-ai-content.webp"
+          alt=""
+          class="w-[200px]"
+        />
+      </div>
+    </div>
+  </body>
+</html>
